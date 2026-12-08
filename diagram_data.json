@@ -1,0 +1,2809 @@
+{
+    "floors": [
+        {
+            "id": "floor_1",
+            "name": "ชั้น 1",
+            "nodes": [
+                {
+                    "id": "node_1796277762350",
+                    "type": "Media Converter",
+                    "icon": "fa-right-left",
+                    "color": "#64748b",
+                    "x": 125,
+                    "y": 725,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Media Converter-1",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Media-Converter.png"
+                },
+                {
+                    "id": "node_1796277764406",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 125,
+                    "y": 675,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-2",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796277768088",
+                    "type": "Switch Hub",
+                    "icon": "fa-network-wired",
+                    "color": "#3498db",
+                    "x": 175,
+                    "y": 625,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Switch Hub-3",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/network-hup.png"
+                },
+                {
+                    "id": "node_1796277770794",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 175,
+                    "y": 675,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-4",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796277772804",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 250,
+                    "y": 550,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-5",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796277821166",
+                    "type": "Switch Manage",
+                    "icon": "fa-sliders",
+                    "color": "#0ea5e9",
+                    "x": 550,
+                    "y": 175,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Switch Manage-6",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Switch manage.png"
+                },
+                {
+                    "id": "door_1796278236058",
+                    "type": "Door",
+                    "icon": "",
+                    "color": "#334155",
+                    "x": 175,
+                    "y": 447.27272727272725,
+                    "width": 120,
+                    "height": 80,
+                    "rotation": 0,
+                    "wallSnapped": true,
+                    "asset": {
+                        "name": "ประตู",
+                        "ip": "",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "",
+                    "flipHinge": true
+                },
+                {
+                    "id": "door_1796278243349",
+                    "type": "Door",
+                    "icon": "",
+                    "color": "#334155",
+                    "x": 125,
+                    "y": 447.27272727272725,
+                    "width": 120,
+                    "height": 80,
+                    "rotation": 0,
+                    "wallSnapped": true,
+                    "asset": {
+                        "name": "ประตู",
+                        "ip": "",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": ""
+                },
+                {
+                    "id": "door_1796278492232",
+                    "type": "Door",
+                    "icon": "",
+                    "color": "#334155",
+                    "x": 241.81818181818176,
+                    "y": 375,
+                    "width": 120,
+                    "height": 80,
+                    "rotation": 90,
+                    "wallSnapped": true,
+                    "asset": {
+                        "name": "ประตู",
+                        "ip": "",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": ""
+                },
+                {
+                    "id": "door_1796278496951",
+                    "type": "Door",
+                    "icon": "",
+                    "color": "#334155",
+                    "x": 241.81818181818176,
+                    "y": 421.15384615384613,
+                    "width": 120,
+                    "height": 80,
+                    "rotation": 90,
+                    "wallSnapped": true,
+                    "asset": {
+                        "name": "ประตู",
+                        "ip": "",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "",
+                    "flipSwing": false,
+                    "flipHinge": true
+                },
+                {
+                    "id": "node_1796278582905",
+                    "type": "Switch Hub",
+                    "icon": "fa-network-wired",
+                    "color": "#3498db",
+                    "x": 350,
+                    "y": 625,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Switch Hub-11",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/network-hup.png"
+                },
+                {
+                    "id": "node_1796278747270",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 675,
+                    "y": 525,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-13",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796278747597",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 675,
+                    "y": 600,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-14",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796278760538",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 800,
+                    "y": 550,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-15",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796278764405",
+                    "type": "Switch Hub",
+                    "icon": "fa-network-wired",
+                    "color": "#3498db",
+                    "x": 825,
+                    "y": 500,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Switch Hub-16",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/network-hup.png"
+                },
+                {
+                    "id": "node_1796278843507",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 850,
+                    "y": 600,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-17",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796278843806",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 925,
+                    "y": 600,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-18",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796278844083",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 925,
+                    "y": 550,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-19",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796278844381",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 950,
+                    "y": 475,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-20",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796278844686",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 800,
+                    "y": 450,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-21",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796278845010",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 950,
+                    "y": 375,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-22",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796278845474",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 875,
+                    "y": 375,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-23",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796278846705",
+                    "type": "Switch Hub",
+                    "icon": "fa-network-wired",
+                    "color": "#3498db",
+                    "x": 825,
+                    "y": 375,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Switch Hub-24",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/network-hup.png"
+                },
+                {
+                    "id": "door_1796279208376",
+                    "type": "Door",
+                    "icon": "",
+                    "color": "#334155",
+                    "x": 242.43940001685803,
+                    "y": 274.57412003060165,
+                    "width": 120,
+                    "height": 80,
+                    "rotation": 90.48958729750575,
+                    "wallSnapped": true,
+                    "asset": {
+                        "name": "ประตู",
+                        "ip": "",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": ""
+                },
+                {
+                    "id": "door_1796279213190",
+                    "type": "Door",
+                    "icon": "",
+                    "color": "#334155",
+                    "x": 242.05257049113783,
+                    "y": 319.8431862297494,
+                    "width": 120,
+                    "height": 80,
+                    "rotation": 90.48958729750575,
+                    "wallSnapped": true,
+                    "asset": {
+                        "name": "ประตู",
+                        "ip": "",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "",
+                    "flipHinge": true
+                },
+                {
+                    "id": "node_1796279250167",
+                    "type": "Switch Hub",
+                    "icon": "fa-network-wired",
+                    "color": "#3498db",
+                    "x": 350,
+                    "y": 350,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Switch Hub-27",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/network-hup.png"
+                },
+                {
+                    "id": "node_1796279254841",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 400,
+                    "y": 350,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-28",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796279255118",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 450,
+                    "y": 350,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-29",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796279255399",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 500,
+                    "y": 350,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-30",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796279272441",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 600,
+                    "y": 350,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-31",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796279275401",
+                    "type": "Switch Hub",
+                    "icon": "fa-network-wired",
+                    "color": "#3498db",
+                    "x": 675,
+                    "y": 350,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Switch Hub-32",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/network-hup.png"
+                },
+                {
+                    "id": "node_1796279588756",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 375,
+                    "y": 250,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-33",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "door_1796279805742",
+                    "type": "Door",
+                    "icon": "",
+                    "color": "#334155",
+                    "x": 367.6064225464418,
+                    "y": 151.91210559977077,
+                    "width": 120,
+                    "height": 80,
+                    "rotation": 269.91777113136584,
+                    "wallSnapped": true,
+                    "asset": {
+                        "name": "ประตู",
+                        "ip": "",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "",
+                    "flipHinge": true,
+                    "flipSwing": true
+                },
+                {
+                    "id": "node_1796279828477",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 475,
+                    "y": 250,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-35",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "door_1796279890546",
+                    "type": "Door",
+                    "icon": "",
+                    "color": "#334155",
+                    "x": 518.6134731737114,
+                    "y": 243.84067632963294,
+                    "width": 120,
+                    "height": 80,
+                    "rotation": 359.90666659545417,
+                    "wallSnapped": true,
+                    "asset": {
+                        "name": "ประตู",
+                        "ip": "",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": ""
+                },
+                {
+                    "id": "door_1796279892583",
+                    "type": "Door",
+                    "icon": "",
+                    "color": "#334155",
+                    "x": 705.0026936768138,
+                    "y": 243.5370526411961,
+                    "width": 120,
+                    "height": 80,
+                    "rotation": 359.90666659545417,
+                    "wallSnapped": true,
+                    "asset": {
+                        "name": "ประตู",
+                        "ip": "",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "",
+                    "flipHinge": true
+                },
+                {
+                    "id": "door_1796279893910",
+                    "type": "Door",
+                    "icon": "",
+                    "color": "#334155",
+                    "x": 858.6330140452303,
+                    "y": 243.28679243623316,
+                    "width": 120,
+                    "height": 80,
+                    "rotation": 359.90666659545417,
+                    "wallSnapped": true,
+                    "asset": {
+                        "name": "ประตู",
+                        "ip": "",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "",
+                    "flipHinge": true
+                },
+                {
+                    "id": "door_1796280309616",
+                    "type": "Door",
+                    "icon": "",
+                    "color": "#334155",
+                    "x": 547.493726893542,
+                    "y": 271.9992504849163,
+                    "width": 120,
+                    "height": 80,
+                    "rotation": 89.99522511063674,
+                    "wallSnapped": true,
+                    "asset": {
+                        "name": "ประตู",
+                        "ip": "",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": ""
+                },
+                {
+                    "id": "node_1796280395804",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 900,
+                    "y": 125,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-44",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796281045862",
+                    "type": "Switch Hub",
+                    "icon": "fa-network-wired",
+                    "color": "#3498db",
+                    "x": 600,
+                    "y": 400,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Switch Hub-40",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/network-hup.png"
+                },
+                {
+                    "id": "node_1796281359341",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 750,
+                    "y": 125,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-41",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796281359880",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 800,
+                    "y": 175,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-42",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796281378354",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 625,
+                    "y": 125,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-43",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796281386666",
+                    "type": "Outlet",
+                    "icon": "fa-plug",
+                    "color": "#6366f1",
+                    "x": 675,
+                    "y": 125,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Outlet-44",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/Outlet.png"
+                },
+                {
+                    "id": "node_1796281853700",
+                    "type": "Switch Hub",
+                    "icon": "fa-network-wired",
+                    "color": "#3498db",
+                    "x": 675,
+                    "y": 200,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Switch Hub-45",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/network-hup.png"
+                },
+                {
+                    "id": "node_1796282273901",
+                    "type": "Switch Layer3",
+                    "icon": "fa-diagram-project",
+                    "color": "#2563eb",
+                    "x": 550,
+                    "y": 125,
+                    "width": 50,
+                    "height": 25,
+                    "rotation": 0,
+                    "asset": {
+                        "name": "Switch Layer3-46",
+                        "ip": "192.168.1.x",
+                        "sn": "",
+                        "model": "",
+                        "note": ""
+                    },
+                    "image": "รูปอุปกรณ์\/อุปกรณ์ Switch Layer3.png"
+                }
+            ],
+            "connections": [
+                {
+                    "from": "node_1796282273901",
+                    "to": "node_1796277821166",
+                    "type": "rj45",
+                    "fromSide": "auto",
+                    "toSide": "auto",
+                    "routePoints": [
+                        {
+                            "x": 361.3636363636363,
+                            "y": 243.18181818181816
+                        }
+                    ]
+                },
+                {
+                    "from": "node_1796277764406",
+                    "to": "node_1796277762350",
+                    "type": "rj45",
+                    "fromSide": "auto",
+                    "toSide": "auto"
+                },
+                {
+                    "from": "node_1796277768088",
+                    "to": "node_1796277770794",
+                    "type": "rj45",
+                    "fromSide": "auto",
+                    "toSide": "auto"
+                },
+                {
+                    "from": "node_1796277770794",
+                    "to": "node_1796277772804",
+                    "type": "rj45",
+                    "fromSide": "right",
+                    "toSide": "bottom",
+                    "fromPort": "",
+                    "toPort": "",
+                    "vlan": "",
+                    "routePoints": [
+                        {
+                            "x": 268,
+                            "y": 692
+                        }
+                    ]
+                },
+                {
+                    "from": "node_1796277772804",
+                    "to": "node_1796277821166",
+                    "type": "rj45",
+                    "fromSide": "auto",
+                    "toSide": "left",
+                    "fromPort": "",
+                    "toPort": "",
+                    "vlan": "",
+                    "routePoints": [
+                        {
+                            "x": 361.3636363636363,
+                            "y": 243.18181818181816
+                        }
+                    ]
+                },
+                {
+                    "from": "node_1796279254841",
+                    "to": "node_1796277821166",
+                    "type": "rj45",
+                    "fromSide": "auto",
+                    "toSide": "auto",
+                    "routePoints": [
+                        {
+                            "x": 361.3636363636363,
+                            "y": 243.18181818181816
+                        }
+                    ]
+                },
+                {
+                    "from": "node_1796279255118",
+                    "to": "node_1796277821166",
+                    "type": "rj45",
+                    "fromSide": "top",
+                    "toSide": "bottom",
+                    "fromPort": "",
+                    "toPort": "",
+                    "vlan": "",
+                    "routePoints": [
+                        {
+                            "x": 361.3636363636363,
+                            "y": 243.18181818181816
+                        }
+                    ]
+                },
+                {
+                    "from": "node_1796279255399",
+                    "to": "node_1796277821166",
+                    "type": "rj45",
+                    "fromSide": "auto",
+                    "toSide": "auto",
+                    "routePoints": [
+                        {
+                            "x": 361.3636363636363,
+                            "y": 243.18181818181816
+                        }
+                    ]
+                },
+                {
+                    "from": "node_1796279588756",
+                    "to": "node_1796277821166",
+                    "type": "rj45",
+                    "fromSide": "auto",
+                    "toSide": "auto",
+                    "routePoints": [
+                        {
+                            "x": 361.3636363636363,
+                            "y": 243.18181818181816
+                        }
+                    ]
+                },
+                {
+                    "from": "node_1796279828477",
+                    "to": "node_1796277821166",
+                    "type": "rj45",
+                    "fromSide": "auto",
+                    "toSide": "auto",
+                    "routePoints": [
+                        {
+                            "x": 361.3636363636363,
+                            "y": 243.18181818181816
+                        }
+                    ]
+                },
+                {
+                    "from": "node_1796279272441",
+                    "to": "node_1796279275401",
+                    "type": "rj45",
+                    "fromSide": "right",
+                    "toSide": "left",
+                    "fromPort": "",
+                    "toPort": "",
+                    "vlan": ""
+                },
+                {
+                    "from": "node_1796279250167",
+                    "to": "node_1796279255118",
+                    "type": "rj45",
+                    "fromSide": "bottom",
+                    "toSide": "bottom",
+                    "fromPort": "",
+                    "toPort": "",
+                    "routePoints": [
+                        {
+                            "x": 425,
+                            "y": 399
+                        }
+                    ],
+                    "vlan": ""
+                },
+                {
+                    "from": "node_1796278582905",
+                    "to": "node_1796281045862",
+                    "type": "rj45",
+                    "fromSide": "right",
+                    "toSide": "bottom",
+                    "fromPort": "",
+                    "toPort": "",
+                    "vlan": "",
+                    "routePoints": [
+                        {
+                            "x": 624,
+                            "y": 600
+                        }
+                    ]
+                },
+                {
+                    "from": "node_1796278760538",
+                    "to": "node_1796278764405",
+                    "type": "rj45",
+                    "fromSide": "right",
+                    "toSide": "bottom",
+                    "fromPort": "",
+                    "toPort": "",
+                    "vlan": "",
+                    "routePoints": [
+                        {
+                            "x": 868.3333333333334,
+                            "y": 536.6666666666667
+                        }
+                    ]
+                },
+                {
+                    "from": "node_1796278846705",
+                    "to": "node_1796278845010",
+                    "type": "rj45",
+                    "fromSide": "top",
+                    "toSide": "top",
+                    "fromPort": "",
+                    "toPort": "",
+                    "vlan": ""
+                }
+            ],
+            "walls": [
+                {
+                    "x1": 101.81818181818176,
+                    "y1": 487.27272727272725,
+                    "x2": 301.81818181818176,
+                    "y2": 487.27272727272725,
+                    "type": "free"
+                },
+                {
+                    "x1": 301.81818181818176,
+                    "y1": 487.27272727272725,
+                    "x2": 301.25,
+                    "y2": 746.875,
+                    "type": "free"
+                },
+                {
+                    "x1": 301.25,
+                    "y1": 746.875,
+                    "x2": 102.5,
+                    "y2": 746.875,
+                    "type": "free"
+                },
+                {
+                    "x1": 102.5,
+                    "y1": 746.875,
+                    "x2": 101.81818181818176,
+                    "y2": 487.27272727272725,
+                    "type": "free"
+                },
+                {
+                    "x1": 101.81818181818176,
+                    "y1": 487.27272727272725,
+                    "x2": 101.81818181818176,
+                    "y2": 487.27272727272725,
+                    "type": "free"
+                },
+                {
+                    "x1": 301.46751527996855,
+                    "y1": 647.4922685823593,
+                    "x2": 676.875,
+                    "y2": 648.125,
+                    "type": "free"
+                },
+                {
+                    "x1": 676.875,
+                    "y1": 648.125,
+                    "x2": 676.8181818181818,
+                    "y2": 387.27272727272725,
+                    "type": "free"
+                },
+                {
+                    "x1": 676.8181818181818,
+                    "y1": 387.27272727272725,
+                    "x2": 301.8181818181818,
+                    "y2": 387.27272727272725,
+                    "type": "free"
+                },
+                {
+                    "x1": 301.81818181818176,
+                    "y1": 412.27272727272725,
+                    "x2": 301.81818181818176,
+                    "y2": 637.2727272727273,
+                    "type": "free"
+                },
+                {
+                    "x1": 301.81818181818176,
+                    "y1": 637.2727272727273,
+                    "x2": 301.81818181818176,
+                    "y2": 637.2727272727273,
+                    "type": "free"
+                },
+                {
+                    "x1": 301.81818181818176,
+                    "y1": 637.2727272727273,
+                    "x2": 301.81818181818176,
+                    "y2": 637.2727272727273,
+                    "type": "free"
+                },
+                {
+                    "x1": 301.81818181818176,
+                    "y1": 637.2727272727273,
+                    "x2": 301.81818181818176,
+                    "y2": 637.2727272727273,
+                    "type": "free"
+                },
+                {
+                    "x1": 676.875,
+                    "y1": 648.125,
+                    "x2": 1002.2727272727273,
+                    "y2": 645,
+                    "type": "free"
+                },
+                {
+                    "x1": 1002.2727272727273,
+                    "y1": 645,
+                    "x2": 1001.3636363636363,
+                    "y2": 385.9090909090909,
+                    "type": "free"
+                },
+                {
+                    "x1": 1001.3636363636363,
+                    "y1": 385.9090909090909,
+                    "x2": 760.8181818181818,
+                    "y2": 387.27272727272725,
+                    "type": "free"
+                },
+                {
+                    "x1": 676.8181818181818,
+                    "y1": 387.27272727272725,
+                    "x2": 676.8181818181818,
+                    "y2": 410.27272727272725,
+                    "type": "free"
+                },
+                {
+                    "x1": 826.8181818181818,
+                    "y1": 452.27272727272725,
+                    "x2": 826.8181818181818,
+                    "y2": 591.3636363636364,
+                    "type": "free"
+                },
+                {
+                    "x1": 826.8181818181818,
+                    "y1": 591.3636363636364,
+                    "x2": 826.8181818181818,
+                    "y2": 523.2727272727273,
+                    "type": "free"
+                },
+                {
+                    "x1": 826.8181818181818,
+                    "y1": 523.2727272727273,
+                    "x2": 1001.8452331653768,
+                    "y2": 523.1641794051613,
+                    "type": "free"
+                },
+                {
+                    "x1": 1001.8452331653768,
+                    "y1": 523.1641794051613,
+                    "x2": 1001.8452331653768,
+                    "y2": 523.1641794051613,
+                    "type": "free"
+                },
+                {
+                    "x1": 1001.8452331653768,
+                    "y1": 523.1641794051613,
+                    "x2": 1001.8452331653768,
+                    "y2": 523.1641794051613,
+                    "type": "free"
+                },
+                {
+                    "x1": 424.99999999999994,
+                    "y1": 284.09090909090907,
+                    "x2": 1001.362873535267,
+                    "y2": 283.1520274266772,
+                    "type": "free"
+                },
+                {
+                    "x1": 1001.365051815764,
+                    "y1": 283.2849159124438,
+                    "x2": 1001.3636363636363,
+                    "y2": 385.9090909090909,
+                    "type": "free"
+                },
+                {
+                    "x1": 1001.3636363636363,
+                    "y1": 385.9090909090909,
+                    "x2": 1001.3636363636363,
+                    "y2": 385.9090909090909,
+                    "type": "free"
+                },
+                {
+                    "x1": 302.7818381130382,
+                    "y1": 274.5,
+                    "x2": 301.8181818181818,
+                    "y2": 387.27272727272725,
+                    "type": "free"
+                },
+                {
+                    "x1": 301.8181818181818,
+                    "y1": 387.27272727272725,
+                    "x2": 301.8181818181818,
+                    "y2": 387.27272727272725,
+                    "type": "free"
+                },
+                {
+                    "x1": 302.7818381130382,
+                    "y1": 277.99970544840653,
+                    "x2": 301.6666666666667,
+                    "y2": 117.5,
+                    "type": "free"
+                },
+                {
+                    "x1": 301.6666666666667,
+                    "y1": 117.5,
+                    "x2": 998.6363636363635,
+                    "y2": 116.81818181818181,
+                    "type": "free"
+                },
+                {
+                    "x1": 998.6363636363635,
+                    "y1": 116.81818181818181,
+                    "x2": 1001.365051815764,
+                    "y2": 283.2849159124438,
+                    "type": "free"
+                },
+                {
+                    "x1": 1001.365051815764,
+                    "y1": 283.2849159124438,
+                    "x2": 1001.365051815764,
+                    "y2": 283.2849159124438,
+                    "type": "free"
+                },
+                {
+                    "x1": 1001.365051815764,
+                    "y1": 283.2849159124438,
+                    "x2": 1001.365051815764,
+                    "y2": 283.2849159124438,
+                    "type": "free"
+                },
+                {
+                    "x1": 427.7387088870531,
+                    "y1": 284.0870792600166,
+                    "x2": 427.49947241489554,
+                    "y2": 117.3909909277376,
+                    "type": "free"
+                },
+                {
+                    "x1": 550.5006795566317,
+                    "y1": 117.28443487188278,
+                    "x2": 550.4769059801106,
+                    "y2": 283.91544125163557,
+                    "type": "free"
+                },
+                {
+                    "x1": 550.4769059801106,
+                    "y1": 283.91544125163557,
+                    "x2": 550.4893733751359,
+                    "y2": 283.91542381713754,
+                    "type": "free"
+                },
+                {
+                    "x1": 676.4997186963252,
+                    "y1": 117.17528179148457,
+                    "x2": 675.9351740951329,
+                    "y2": 283.73999947569126,
+                    "type": "free"
+                },
+                {
+                    "x1": 675.9351740951329,
+                    "y1": 283.73999947569126,
+                    "x2": 675.9486674285604,
+                    "y2": 283.73998060651337,
+                    "type": "free"
+                },
+                {
+                    "x1": 675.9486674285604,
+                    "y1": 283.73998060651337,
+                    "x2": 675.9621607356012,
+                    "y2": 283.73996173737237,
+                    "type": "free"
+                },
+                {
+                    "x1": 797.999627513409,
+                    "y1": 117.07002631171233,
+                    "x2": 798.678704787202,
+                    "y2": 283.5683540087656,
+                    "type": "free"
+                },
+                {
+                    "x1": 798.678704787202,
+                    "y1": 283.5683540087656,
+                    "x2": 786.8182050119036,
+                    "y2": 283.5849398199316,
+                    "type": "free"
+                },
+                {
+                    "x1": 951.3629518947935,
+                    "y1": 116.93716752651332,
+                    "x2": 950.5015280885859,
+                    "y2": 283.3560438426118,
+                    "type": "free"
+                },
+                {
+                    "x1": 950.5015280885859,
+                    "y1": 283.3560438426118,
+                    "x2": 950.5081281116093,
+                    "y2": 283.3560346130905,
+                    "type": "free"
+                },
+                {
+                    "x1": 607.491379813481,
+                    "y1": 283.83571178705625,
+                    "x2": 607.5,
+                    "y2": 387.27272727272725,
+                    "type": "free"
+                }
+            ],
+            "rooms": [],
+            "annotations": [],
+            "dimensions": [],
+            "canvasWidth": 1700,
+            "canvasHeight": 900,
+            "underlay": {
+                "url": "",
+                "dataUrl": "",
+                "name": "",
+                "opacity": 70,
+                "scale": 100,
+                "x": -25,
+                "y": 75,
+                "locked": false
+            },
+            "gridMetersPerCell": 1,
+            "titleBlock": {
+                "enabled": false,
+                "projectName": "",
+                "drawnBy": "",
+                "date": "",
+                "scale": "1:100"
+            }
+        }
+    ],
+    "currentFloorId": "floor_1",
+    "nodes": [
+        {
+            "id": "node_1796277762350",
+            "type": "Media Converter",
+            "icon": "fa-right-left",
+            "color": "#64748b",
+            "x": 125,
+            "y": 725,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Media Converter-1",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Media-Converter.png"
+        },
+        {
+            "id": "node_1796277764406",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 125,
+            "y": 675,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-2",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796277768088",
+            "type": "Switch Hub",
+            "icon": "fa-network-wired",
+            "color": "#3498db",
+            "x": 175,
+            "y": 625,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Switch Hub-3",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/network-hup.png"
+        },
+        {
+            "id": "node_1796277770794",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 175,
+            "y": 675,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-4",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796277772804",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 250,
+            "y": 550,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-5",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796277821166",
+            "type": "Switch Manage",
+            "icon": "fa-sliders",
+            "color": "#0ea5e9",
+            "x": 550,
+            "y": 175,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Switch Manage-6",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Switch manage.png"
+        },
+        {
+            "id": "door_1796278236058",
+            "type": "Door",
+            "icon": "",
+            "color": "#334155",
+            "x": 175,
+            "y": 447.27272727272725,
+            "width": 120,
+            "height": 80,
+            "rotation": 0,
+            "wallSnapped": true,
+            "asset": {
+                "name": "ประตู",
+                "ip": "",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "",
+            "flipHinge": true
+        },
+        {
+            "id": "door_1796278243349",
+            "type": "Door",
+            "icon": "",
+            "color": "#334155",
+            "x": 125,
+            "y": 447.27272727272725,
+            "width": 120,
+            "height": 80,
+            "rotation": 0,
+            "wallSnapped": true,
+            "asset": {
+                "name": "ประตู",
+                "ip": "",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": ""
+        },
+        {
+            "id": "door_1796278492232",
+            "type": "Door",
+            "icon": "",
+            "color": "#334155",
+            "x": 241.81818181818176,
+            "y": 375,
+            "width": 120,
+            "height": 80,
+            "rotation": 90,
+            "wallSnapped": true,
+            "asset": {
+                "name": "ประตู",
+                "ip": "",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": ""
+        },
+        {
+            "id": "door_1796278496951",
+            "type": "Door",
+            "icon": "",
+            "color": "#334155",
+            "x": 241.81818181818176,
+            "y": 421.15384615384613,
+            "width": 120,
+            "height": 80,
+            "rotation": 90,
+            "wallSnapped": true,
+            "asset": {
+                "name": "ประตู",
+                "ip": "",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "",
+            "flipSwing": false,
+            "flipHinge": true
+        },
+        {
+            "id": "node_1796278582905",
+            "type": "Switch Hub",
+            "icon": "fa-network-wired",
+            "color": "#3498db",
+            "x": 350,
+            "y": 625,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Switch Hub-11",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/network-hup.png"
+        },
+        {
+            "id": "node_1796278747270",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 675,
+            "y": 525,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-13",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796278747597",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 675,
+            "y": 600,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-14",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796278760538",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 800,
+            "y": 550,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-15",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796278764405",
+            "type": "Switch Hub",
+            "icon": "fa-network-wired",
+            "color": "#3498db",
+            "x": 825,
+            "y": 500,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Switch Hub-16",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/network-hup.png"
+        },
+        {
+            "id": "node_1796278843507",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 850,
+            "y": 600,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-17",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796278843806",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 925,
+            "y": 600,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-18",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796278844083",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 925,
+            "y": 550,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-19",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796278844381",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 950,
+            "y": 475,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-20",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796278844686",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 800,
+            "y": 450,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-21",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796278845010",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 950,
+            "y": 375,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-22",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796278845474",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 875,
+            "y": 375,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-23",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796278846705",
+            "type": "Switch Hub",
+            "icon": "fa-network-wired",
+            "color": "#3498db",
+            "x": 825,
+            "y": 375,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Switch Hub-24",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/network-hup.png"
+        },
+        {
+            "id": "door_1796279208376",
+            "type": "Door",
+            "icon": "",
+            "color": "#334155",
+            "x": 242.43940001685803,
+            "y": 274.57412003060165,
+            "width": 120,
+            "height": 80,
+            "rotation": 90.48958729750575,
+            "wallSnapped": true,
+            "asset": {
+                "name": "ประตู",
+                "ip": "",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": ""
+        },
+        {
+            "id": "door_1796279213190",
+            "type": "Door",
+            "icon": "",
+            "color": "#334155",
+            "x": 242.05257049113783,
+            "y": 319.8431862297494,
+            "width": 120,
+            "height": 80,
+            "rotation": 90.48958729750575,
+            "wallSnapped": true,
+            "asset": {
+                "name": "ประตู",
+                "ip": "",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "",
+            "flipHinge": true
+        },
+        {
+            "id": "node_1796279250167",
+            "type": "Switch Hub",
+            "icon": "fa-network-wired",
+            "color": "#3498db",
+            "x": 350,
+            "y": 350,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Switch Hub-27",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/network-hup.png"
+        },
+        {
+            "id": "node_1796279254841",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 400,
+            "y": 350,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-28",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796279255118",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 450,
+            "y": 350,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-29",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796279255399",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 500,
+            "y": 350,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-30",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796279272441",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 600,
+            "y": 350,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-31",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796279275401",
+            "type": "Switch Hub",
+            "icon": "fa-network-wired",
+            "color": "#3498db",
+            "x": 675,
+            "y": 350,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Switch Hub-32",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/network-hup.png"
+        },
+        {
+            "id": "node_1796279588756",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 375,
+            "y": 250,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-33",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "door_1796279805742",
+            "type": "Door",
+            "icon": "",
+            "color": "#334155",
+            "x": 367.6064225464418,
+            "y": 151.91210559977077,
+            "width": 120,
+            "height": 80,
+            "rotation": 269.91777113136584,
+            "wallSnapped": true,
+            "asset": {
+                "name": "ประตู",
+                "ip": "",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "",
+            "flipHinge": true,
+            "flipSwing": true
+        },
+        {
+            "id": "node_1796279828477",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 475,
+            "y": 250,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-35",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "door_1796279890546",
+            "type": "Door",
+            "icon": "",
+            "color": "#334155",
+            "x": 518.6134731737114,
+            "y": 243.84067632963294,
+            "width": 120,
+            "height": 80,
+            "rotation": 359.90666659545417,
+            "wallSnapped": true,
+            "asset": {
+                "name": "ประตู",
+                "ip": "",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": ""
+        },
+        {
+            "id": "door_1796279892583",
+            "type": "Door",
+            "icon": "",
+            "color": "#334155",
+            "x": 705.0026936768138,
+            "y": 243.5370526411961,
+            "width": 120,
+            "height": 80,
+            "rotation": 359.90666659545417,
+            "wallSnapped": true,
+            "asset": {
+                "name": "ประตู",
+                "ip": "",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "",
+            "flipHinge": true
+        },
+        {
+            "id": "door_1796279893910",
+            "type": "Door",
+            "icon": "",
+            "color": "#334155",
+            "x": 858.6330140452303,
+            "y": 243.28679243623316,
+            "width": 120,
+            "height": 80,
+            "rotation": 359.90666659545417,
+            "wallSnapped": true,
+            "asset": {
+                "name": "ประตู",
+                "ip": "",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "",
+            "flipHinge": true
+        },
+        {
+            "id": "door_1796280309616",
+            "type": "Door",
+            "icon": "",
+            "color": "#334155",
+            "x": 547.493726893542,
+            "y": 271.9992504849163,
+            "width": 120,
+            "height": 80,
+            "rotation": 89.99522511063674,
+            "wallSnapped": true,
+            "asset": {
+                "name": "ประตู",
+                "ip": "",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": ""
+        },
+        {
+            "id": "node_1796280395804",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 900,
+            "y": 125,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-44",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796281045862",
+            "type": "Switch Hub",
+            "icon": "fa-network-wired",
+            "color": "#3498db",
+            "x": 600,
+            "y": 400,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Switch Hub-40",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/network-hup.png"
+        },
+        {
+            "id": "node_1796281359341",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 750,
+            "y": 125,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-41",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796281359880",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 800,
+            "y": 175,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-42",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796281378354",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 625,
+            "y": 125,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-43",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796281386666",
+            "type": "Outlet",
+            "icon": "fa-plug",
+            "color": "#6366f1",
+            "x": 675,
+            "y": 125,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Outlet-44",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/Outlet.png"
+        },
+        {
+            "id": "node_1796281853700",
+            "type": "Switch Hub",
+            "icon": "fa-network-wired",
+            "color": "#3498db",
+            "x": 675,
+            "y": 200,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Switch Hub-45",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/network-hup.png"
+        },
+        {
+            "id": "node_1796282273901",
+            "type": "Switch Layer3",
+            "icon": "fa-diagram-project",
+            "color": "#2563eb",
+            "x": 550,
+            "y": 125,
+            "width": 50,
+            "height": 25,
+            "rotation": 0,
+            "asset": {
+                "name": "Switch Layer3-46",
+                "ip": "192.168.1.x",
+                "sn": "",
+                "model": "",
+                "note": ""
+            },
+            "image": "รูปอุปกรณ์\/อุปกรณ์ Switch Layer3.png"
+        }
+    ],
+    "connections": [
+        {
+            "from": "node_1796282273901",
+            "to": "node_1796277821166",
+            "type": "rj45",
+            "fromSide": "auto",
+            "toSide": "auto",
+            "routePoints": [
+                {
+                    "x": 361.3636363636363,
+                    "y": 243.18181818181816
+                }
+            ]
+        },
+        {
+            "from": "node_1796277764406",
+            "to": "node_1796277762350",
+            "type": "rj45",
+            "fromSide": "auto",
+            "toSide": "auto"
+        },
+        {
+            "from": "node_1796277768088",
+            "to": "node_1796277770794",
+            "type": "rj45",
+            "fromSide": "auto",
+            "toSide": "auto"
+        },
+        {
+            "from": "node_1796277770794",
+            "to": "node_1796277772804",
+            "type": "rj45",
+            "fromSide": "right",
+            "toSide": "bottom",
+            "fromPort": "",
+            "toPort": "",
+            "vlan": "",
+            "routePoints": [
+                {
+                    "x": 268,
+                    "y": 692
+                }
+            ]
+        },
+        {
+            "from": "node_1796277772804",
+            "to": "node_1796277821166",
+            "type": "rj45",
+            "fromSide": "auto",
+            "toSide": "left",
+            "fromPort": "",
+            "toPort": "",
+            "vlan": "",
+            "routePoints": [
+                {
+                    "x": 361.3636363636363,
+                    "y": 243.18181818181816
+                }
+            ]
+        },
+        {
+            "from": "node_1796279254841",
+            "to": "node_1796277821166",
+            "type": "rj45",
+            "fromSide": "auto",
+            "toSide": "auto",
+            "routePoints": [
+                {
+                    "x": 361.3636363636363,
+                    "y": 243.18181818181816
+                }
+            ]
+        },
+        {
+            "from": "node_1796279255118",
+            "to": "node_1796277821166",
+            "type": "rj45",
+            "fromSide": "top",
+            "toSide": "bottom",
+            "fromPort": "",
+            "toPort": "",
+            "vlan": "",
+            "routePoints": [
+                {
+                    "x": 361.3636363636363,
+                    "y": 243.18181818181816
+                }
+            ]
+        },
+        {
+            "from": "node_1796279255399",
+            "to": "node_1796277821166",
+            "type": "rj45",
+            "fromSide": "auto",
+            "toSide": "auto",
+            "routePoints": [
+                {
+                    "x": 361.3636363636363,
+                    "y": 243.18181818181816
+                }
+            ]
+        },
+        {
+            "from": "node_1796279588756",
+            "to": "node_1796277821166",
+            "type": "rj45",
+            "fromSide": "auto",
+            "toSide": "auto",
+            "routePoints": [
+                {
+                    "x": 361.3636363636363,
+                    "y": 243.18181818181816
+                }
+            ]
+        },
+        {
+            "from": "node_1796279828477",
+            "to": "node_1796277821166",
+            "type": "rj45",
+            "fromSide": "auto",
+            "toSide": "auto",
+            "routePoints": [
+                {
+                    "x": 361.3636363636363,
+                    "y": 243.18181818181816
+                }
+            ]
+        },
+        {
+            "from": "node_1796279272441",
+            "to": "node_1796279275401",
+            "type": "rj45",
+            "fromSide": "right",
+            "toSide": "left",
+            "fromPort": "",
+            "toPort": "",
+            "vlan": ""
+        },
+        {
+            "from": "node_1796279250167",
+            "to": "node_1796279255118",
+            "type": "rj45",
+            "fromSide": "bottom",
+            "toSide": "bottom",
+            "fromPort": "",
+            "toPort": "",
+            "routePoints": [
+                {
+                    "x": 425,
+                    "y": 399
+                }
+            ],
+            "vlan": ""
+        },
+        {
+            "from": "node_1796278582905",
+            "to": "node_1796281045862",
+            "type": "rj45",
+            "fromSide": "right",
+            "toSide": "bottom",
+            "fromPort": "",
+            "toPort": "",
+            "vlan": "",
+            "routePoints": [
+                {
+                    "x": 624,
+                    "y": 600
+                }
+            ]
+        },
+        {
+            "from": "node_1796278760538",
+            "to": "node_1796278764405",
+            "type": "rj45",
+            "fromSide": "right",
+            "toSide": "bottom",
+            "fromPort": "",
+            "toPort": "",
+            "vlan": "",
+            "routePoints": [
+                {
+                    "x": 868.3333333333334,
+                    "y": 536.6666666666667
+                }
+            ]
+        },
+        {
+            "from": "node_1796278846705",
+            "to": "node_1796278845010",
+            "type": "rj45",
+            "fromSide": "top",
+            "toSide": "top",
+            "fromPort": "",
+            "toPort": "",
+            "vlan": ""
+        }
+    ],
+    "walls": [
+        {
+            "x1": 101.81818181818176,
+            "y1": 487.27272727272725,
+            "x2": 301.81818181818176,
+            "y2": 487.27272727272725,
+            "type": "free"
+        },
+        {
+            "x1": 301.81818181818176,
+            "y1": 487.27272727272725,
+            "x2": 301.25,
+            "y2": 746.875,
+            "type": "free"
+        },
+        {
+            "x1": 301.25,
+            "y1": 746.875,
+            "x2": 102.5,
+            "y2": 746.875,
+            "type": "free"
+        },
+        {
+            "x1": 102.5,
+            "y1": 746.875,
+            "x2": 101.81818181818176,
+            "y2": 487.27272727272725,
+            "type": "free"
+        },
+        {
+            "x1": 101.81818181818176,
+            "y1": 487.27272727272725,
+            "x2": 101.81818181818176,
+            "y2": 487.27272727272725,
+            "type": "free"
+        },
+        {
+            "x1": 301.46751527996855,
+            "y1": 647.4922685823593,
+            "x2": 676.875,
+            "y2": 648.125,
+            "type": "free"
+        },
+        {
+            "x1": 676.875,
+            "y1": 648.125,
+            "x2": 676.8181818181818,
+            "y2": 387.27272727272725,
+            "type": "free"
+        },
+        {
+            "x1": 676.8181818181818,
+            "y1": 387.27272727272725,
+            "x2": 301.8181818181818,
+            "y2": 387.27272727272725,
+            "type": "free"
+        },
+        {
+            "x1": 301.81818181818176,
+            "y1": 412.27272727272725,
+            "x2": 301.81818181818176,
+            "y2": 637.2727272727273,
+            "type": "free"
+        },
+        {
+            "x1": 301.81818181818176,
+            "y1": 637.2727272727273,
+            "x2": 301.81818181818176,
+            "y2": 637.2727272727273,
+            "type": "free"
+        },
+        {
+            "x1": 301.81818181818176,
+            "y1": 637.2727272727273,
+            "x2": 301.81818181818176,
+            "y2": 637.2727272727273,
+            "type": "free"
+        },
+        {
+            "x1": 301.81818181818176,
+            "y1": 637.2727272727273,
+            "x2": 301.81818181818176,
+            "y2": 637.2727272727273,
+            "type": "free"
+        },
+        {
+            "x1": 676.875,
+            "y1": 648.125,
+            "x2": 1002.2727272727273,
+            "y2": 645,
+            "type": "free"
+        },
+        {
+            "x1": 1002.2727272727273,
+            "y1": 645,
+            "x2": 1001.3636363636363,
+            "y2": 385.9090909090909,
+            "type": "free"
+        },
+        {
+            "x1": 1001.3636363636363,
+            "y1": 385.9090909090909,
+            "x2": 760.8181818181818,
+            "y2": 387.27272727272725,
+            "type": "free"
+        },
+        {
+            "x1": 676.8181818181818,
+            "y1": 387.27272727272725,
+            "x2": 676.8181818181818,
+            "y2": 410.27272727272725,
+            "type": "free"
+        },
+        {
+            "x1": 826.8181818181818,
+            "y1": 452.27272727272725,
+            "x2": 826.8181818181818,
+            "y2": 591.3636363636364,
+            "type": "free"
+        },
+        {
+            "x1": 826.8181818181818,
+            "y1": 591.3636363636364,
+            "x2": 826.8181818181818,
+            "y2": 523.2727272727273,
+            "type": "free"
+        },
+        {
+            "x1": 826.8181818181818,
+            "y1": 523.2727272727273,
+            "x2": 1001.8452331653768,
+            "y2": 523.1641794051613,
+            "type": "free"
+        },
+        {
+            "x1": 1001.8452331653768,
+            "y1": 523.1641794051613,
+            "x2": 1001.8452331653768,
+            "y2": 523.1641794051613,
+            "type": "free"
+        },
+        {
+            "x1": 1001.8452331653768,
+            "y1": 523.1641794051613,
+            "x2": 1001.8452331653768,
+            "y2": 523.1641794051613,
+            "type": "free"
+        },
+        {
+            "x1": 424.99999999999994,
+            "y1": 284.09090909090907,
+            "x2": 1001.362873535267,
+            "y2": 283.1520274266772,
+            "type": "free"
+        },
+        {
+            "x1": 1001.365051815764,
+            "y1": 283.2849159124438,
+            "x2": 1001.3636363636363,
+            "y2": 385.9090909090909,
+            "type": "free"
+        },
+        {
+            "x1": 1001.3636363636363,
+            "y1": 385.9090909090909,
+            "x2": 1001.3636363636363,
+            "y2": 385.9090909090909,
+            "type": "free"
+        },
+        {
+            "x1": 302.7818381130382,
+            "y1": 274.5,
+            "x2": 301.8181818181818,
+            "y2": 387.27272727272725,
+            "type": "free"
+        },
+        {
+            "x1": 301.8181818181818,
+            "y1": 387.27272727272725,
+            "x2": 301.8181818181818,
+            "y2": 387.27272727272725,
+            "type": "free"
+        },
+        {
+            "x1": 302.7818381130382,
+            "y1": 277.99970544840653,
+            "x2": 301.6666666666667,
+            "y2": 117.5,
+            "type": "free"
+        },
+        {
+            "x1": 301.6666666666667,
+            "y1": 117.5,
+            "x2": 998.6363636363635,
+            "y2": 116.81818181818181,
+            "type": "free"
+        },
+        {
+            "x1": 998.6363636363635,
+            "y1": 116.81818181818181,
+            "x2": 1001.365051815764,
+            "y2": 283.2849159124438,
+            "type": "free"
+        },
+        {
+            "x1": 1001.365051815764,
+            "y1": 283.2849159124438,
+            "x2": 1001.365051815764,
+            "y2": 283.2849159124438,
+            "type": "free"
+        },
+        {
+            "x1": 1001.365051815764,
+            "y1": 283.2849159124438,
+            "x2": 1001.365051815764,
+            "y2": 283.2849159124438,
+            "type": "free"
+        },
+        {
+            "x1": 427.7387088870531,
+            "y1": 284.0870792600166,
+            "x2": 427.49947241489554,
+            "y2": 117.3909909277376,
+            "type": "free"
+        },
+        {
+            "x1": 550.5006795566317,
+            "y1": 117.28443487188278,
+            "x2": 550.4769059801106,
+            "y2": 283.91544125163557,
+            "type": "free"
+        },
+        {
+            "x1": 550.4769059801106,
+            "y1": 283.91544125163557,
+            "x2": 550.4893733751359,
+            "y2": 283.91542381713754,
+            "type": "free"
+        },
+        {
+            "x1": 676.4997186963252,
+            "y1": 117.17528179148457,
+            "x2": 675.9351740951329,
+            "y2": 283.73999947569126,
+            "type": "free"
+        },
+        {
+            "x1": 675.9351740951329,
+            "y1": 283.73999947569126,
+            "x2": 675.9486674285604,
+            "y2": 283.73998060651337,
+            "type": "free"
+        },
+        {
+            "x1": 675.9486674285604,
+            "y1": 283.73998060651337,
+            "x2": 675.9621607356012,
+            "y2": 283.73996173737237,
+            "type": "free"
+        },
+        {
+            "x1": 797.999627513409,
+            "y1": 117.07002631171233,
+            "x2": 798.678704787202,
+            "y2": 283.5683540087656,
+            "type": "free"
+        },
+        {
+            "x1": 798.678704787202,
+            "y1": 283.5683540087656,
+            "x2": 786.8182050119036,
+            "y2": 283.5849398199316,
+            "type": "free"
+        },
+        {
+            "x1": 951.3629518947935,
+            "y1": 116.93716752651332,
+            "x2": 950.5015280885859,
+            "y2": 283.3560438426118,
+            "type": "free"
+        },
+        {
+            "x1": 950.5015280885859,
+            "y1": 283.3560438426118,
+            "x2": 950.5081281116093,
+            "y2": 283.3560346130905,
+            "type": "free"
+        },
+        {
+            "x1": 607.491379813481,
+            "y1": 283.83571178705625,
+            "x2": 607.5,
+            "y2": 387.27272727272725,
+            "type": "free"
+        }
+    ],
+    "rooms": []
+}
